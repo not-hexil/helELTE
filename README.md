@@ -7,12 +7,12 @@ I'm a Stipendium Hungaricum Scholarship holder at ELTE, pursuing Bachelor of Sci
 Here are the courses completed so far:
 | Course Name | Semester | Completion Status |
 | --- | --- | --- |
-| Imperative Programming | 2026/27/01 | [ ] |
-| Functional Programming | 2026/27/01 | [x] |
-| Programming | 2026/27/01 | [ ] |
-| Computer Systems | 2026/27/01 | [x] |
-| Basic Mathematics | 2026/27/01 | [ ] |
-| Business Fundamentals | 2026/27/01 | [x] |
+| Imperative Programming | 2026/27/01 | ☐ |
+| Functional Programming | 2026/27/01 | ☑ |
+| Programming | 2026/27/01 | ☐ |
+| Computer Systems | 2026/27/01 | ☑ |
+| Basic Mathematics | 2026/27/01 | ☐ |
+| Business Fundamentals | 2026/27/01 | ☑ |
 
 ---
 
